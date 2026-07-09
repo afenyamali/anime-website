@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Contact | Afe</title>
+    <meta name="description" content="Contact Afe through a professional form or direct email links." />
+    <link rel="icon" href="images/profile.svg" type="image/svg+xml" />
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+  <body data-page="contact.html" data-theme="dark">
+    <div class="loading-screen" aria-hidden="true">
+      <div class="loader"></div>
+    </div>
+
+    <header class="site-header">
+      <a class="brand" href="index.html">Afe</a>
+      <button class="menu-toggle" aria-label="Toggle navigation" aria-expanded="false" aria-controls="site-nav">
+        <span></span><span></span><span></span>
+      </button>
+      <nav id="site-nav" class="site-nav">
+        <a href="index.html" class="nav-link">Home</a>
+        <a href="about.html" class="nav-link">About</a>
+        <a href="projects.html" class="nav-link">Projects</a>
+        <a href="contact.html" class="nav-link active">Contact</a>
+      </nav>
+      <button class="theme-toggle" id="themeToggle" aria-label="Toggle theme">☀</button>
+    </header>
+
+    <main>
+      <section class="section reveal">
+        <div class="contact-layout">
+          <aside class="contact-card">
+            <p class="eyebrow">Contact</p>
+            <h2>Let’s build something meaningful together</h2>
+            <p>Email: <a href="mailto:afenyamali@gmail.com">afenyamali@gmail.com</a></p>
+            <div class="social-list">
+              <a href="https://github.com/" target="_blank" rel="noopener noreferrer">GitHub</a>
+              <a href="https://www.linkedin.com/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+              <a href="https://www.tiktok.com/" target="_blank" rel="noopener noreferrer">TikTok</a>
+            </div>
+          </aside>
+          <form class="contact-form">
+            <label>
+              Full Name
+              <input type="text" name="name" placeholder="Afe Nyamali" />
+            </label>
+            <label>
+              Email Address
+              <input type="email" name="email" placeholder="you@example.com" />
+            </label>
+            <label>
+              Subject
+              <input type="text" name="subject" placeholder="Project inquiry" />
+            </label>
+            <label>
+              Message
+              <textarea name="message" placeholder="Tell me a little about your idea..."></textarea>
+            </label>
+            <button class="btn btn-primary" type="submit">Submit</button>
+          </form>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <p>© <span id="year"></span> Afe. All Rights Reserved.</p>
+      <a href="mailto:afenyamali@gmail.com">afenyamali@gmail.com</a>
+    </footer>
+
+    <button class="back-to-top" id="backToTop" aria-label="Back to top">↑</button>
+
+    <script src="js/script.js"></script>
+  </body>
+</html>

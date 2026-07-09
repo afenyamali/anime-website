@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>About | Afe</title>
+    <meta name="description" content="Learn more about Afe, their interests, skills, and current learning goals." />
+    <link rel="icon" href="images/profile.svg" type="image/svg+xml" />
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+  <body data-page="about.html" data-theme="dark">
+    <div class="loading-screen" aria-hidden="true">
+      <div class="loader"></div>
+    </div>
+
+    <header class="site-header">
+      <a class="brand" href="index.html">Afe</a>
+      <button class="menu-toggle" aria-label="Toggle navigation" aria-expanded="false" aria-controls="site-nav">
+        <span></span><span></span><span></span>
+      </button>
+      <nav id="site-nav" class="site-nav">
+        <a href="index.html" class="nav-link">Home</a>
+        <a href="about.html" class="nav-link active">About</a>
+        <a href="projects.html" class="nav-link">Projects</a>
+        <a href="contact.html" class="nav-link">Contact</a>
+      </nav>
+      <button class="theme-toggle" id="themeToggle" aria-label="Toggle theme">☀</button>
+    </header>
+
+    <main>
+      <section class="section reveal">
+        <div class="section-heading">
+          <p class="eyebrow">About Me</p>
+          <h2>Hello!</h2>
+        </div>
+        <div class="contact-card">
+          <p>I’m Afe, a passionate programmer and aspiring software engineer who enjoys building websites, learning new technologies, and creating games.</p>
+          <p>I’m currently improving my skills in HTML, CSS, JavaScript, Git, GitHub, and modern web development. I also love anime, artificial intelligence, and game development.</p>
+        </div>
+      </section>
+
+      <section class="section reveal">
+        <div class="section-heading">
+          <p class="eyebrow">Skills</p>
+          <h2>What I’m growing with</h2>
+        </div>
+        <div class="skills-grid">
+          <article class="skill-card">
+            <h3>Frontend</h3>
+            <ul>
+              <li>HTML5</li>
+              <li>CSS3</li>
+              <li>JavaScript</li>
+            </ul>
+          </article>
+          <article class="skill-card">
+            <h3>Tools</h3>
+            <ul>
+              <li>Visual Studio Code</li>
+              <li>Git</li>
+              <li>GitHub</li>
+            </ul>
+          </article>
+          <article class="skill-card">
+            <h3>Currently Learning</h3>
+            <ul>
+              <li>React</li>
+              <li>Node.js</li>
+              <li>UI/UX</li>
+              <li>Game Development</li>
+            </ul>
+          </article>
+        </div>
+      </section>
+
+      <section class="section reveal">
+        <div class="section-heading">
+          <p class="eyebrow">Resume</p>
+          <h2>Download my latest resume</h2>
+        </div>
+        <div class="resume-card">
+          <a class="btn btn-primary" href="resume/Resume.pdf" download>Download Resume</a>
+          <iframe src="resume/Resume.pdf" title="Afe resume preview"></iframe>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <p>© <span id="year"></span> Afe. All Rights Reserved.</p>
+      <a href="mailto:afenyamali@gmail.com">afenyamali@gmail.com</a>
+    </footer>
+
+    <button class="back-to-top" id="backToTop" aria-label="Back to top">↑</button>
+
+    <script src="js/script.js"></script>
+  </body>
+</html>

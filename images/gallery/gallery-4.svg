@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 400" role="img" aria-label="Gallery fourth image">
+  <rect width="600" height="400" rx="24" fill="#0f1222"/>
+  <rect x="140" y="110" width="320" height="180" rx="28" fill="#1b2440" stroke="#33d1ff" stroke-width="4"/>
+  <path d="M180 260l70-85 60 55 80-95 70 125" fill="none" stroke="#7c5cff" stroke-width="16" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

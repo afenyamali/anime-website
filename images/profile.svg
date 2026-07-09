@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" role="img" aria-label="Afe profile avatar">
+  <rect width="256" height="256" rx="40" fill="#0f172a"/>
+  <circle cx="128" cy="94" r="52" fill="#7c5cff"/>
+  <path d="M60 216c14-36 44-56 68-56s54 20 68 56" fill="#33d1ff"/>
+  <circle cx="110" cy="92" r="6" fill="#fff"/>
+  <circle cx="148" cy="92" r="6" fill="#fff"/>
+  <path d="M112 121c10 10 22 10 32 0" stroke="#fff" stroke-width="6" stroke-linecap="round" fill="none"/>
+</svg>

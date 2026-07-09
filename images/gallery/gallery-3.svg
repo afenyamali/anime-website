@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 400" role="img" aria-label="Gallery third image">
+  <rect width="600" height="400" rx="24" fill="#09131b"/>
+  <rect x="110" y="120" width="380" height="160" rx="24" fill="#152a3b" stroke="#7c5cff" stroke-width="4"/>
+  <rect x="152" y="158" width="140" height="22" rx="10" fill="#33d1ff"/>
+  <rect x="152" y="198" width="200" height="16" rx="8" fill="#8ea3c9"/>
+  <rect x="152" y="230" width="170" height="16" rx="8" fill="#8ea3c9"/>
+</svg>

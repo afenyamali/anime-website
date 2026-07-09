@@ -3,6 +3,141 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Afe | Personal Portfolio</title>
+    <meta name="description" content="Afe's personal portfolio website featuring projects, skills, and contact information." />
+    <meta name="keywords" content="portfolio, web developer, html, css, javascript, frontend, game development" />
+    <meta name="author" content="Afe" />
+    <meta property="og:title" content="Afe | Personal Portfolio" />
+    <meta property="og:description" content="A modern portfolio for Afe, showcasing projects, skills, and a resume." />
+    <meta property="og:type" content="website" />
+    <link rel="icon" href="images/profile.svg" type="image/svg+xml" />
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+  <body data-page="index.html" data-theme="dark">
+    <div class="loading-screen" aria-hidden="true">
+      <div class="loader"></div>
+    </div>
+
+    <header class="site-header">
+      <a class="brand" href="index.html">Afe</a>
+      <button class="menu-toggle" aria-label="Toggle navigation" aria-expanded="false" aria-controls="site-nav">
+        <span></span><span></span><span></span>
+      </button>
+      <nav id="site-nav" class="site-nav">
+        <a href="index.html" class="nav-link active">Home</a>
+        <a href="about.html" class="nav-link">About</a>
+        <a href="projects.html" class="nav-link">Projects</a>
+        <a href="contact.html" class="nav-link">Contact</a>
+      </nav>
+      <button class="theme-toggle" id="themeToggle" aria-label="Toggle theme">☀</button>
+    </header>
+
+    <main>
+      <section class="hero section reveal">
+        <div class="hero-copy">
+          <p class="eyebrow">Hello, I’m</p>
+          <h1>Afe</h1>
+          <p class="typed-line">I’m a <span id="typingText">Web Developer</span></p>
+          <p class="intro">
+            I create polished websites, sharpen my coding skills, and dream about building immersive games and smart digital experiences.
+          </p>
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="projects.html">View My Projects</a>
+            <a class="btn btn-secondary" href="contact.html">Contact Me</a>
+          </div>
+          <ul class="stats">
+            <li><strong>4+</strong><span>Creative Projects</span></li>
+            <li><strong>100%</strong><span>Passion Driven</span></li>
+            <li><strong>24/7</strong><span>Learning Mode</span></li>
+          </ul>
+        </div>
+        <div class="hero-card">
+          <figure class="profile-frame">
+            <img src="images/profile.svg" alt="Illustration of Afe" />
+          </figure>
+          <div class="hero-card-content">
+            <h2>Building modern experiences</h2>
+            <p>From responsive websites to future full-stack apps, I enjoy turning ideas into interactive products.</p>
+            <a class="text-link" href="resume/Resume.pdf" target="_blank" rel="noopener noreferrer">Open Resume</a>
+          </div>
+        </div>
+      </section>
+
+      <section class="section reveal">
+        <div class="section-heading">
+          <p class="eyebrow">Featured Work</p>
+          <h2>Selected projects I’m proud of</h2>
+        </div>
+        <div class="card-grid">
+          <article class="glass-card">
+            <img src="images/project-dark-ace.svg" alt="Preview of Dark Ace project" />
+            <div class="card-body">
+              <h3>Dark Ace</h3>
+              <p>A responsive website built to strengthen frontend development skills.</p>
+              <span class="badge success">Completed</span>
+            </div>
+          </article>
+          <article class="glass-card">
+            <img src="images/project-portfolio.svg" alt="Preview of the portfolio website" />
+            <div class="card-body">
+              <h3>Personal Portfolio</h3>
+              <p>A polished personal portfolio showcasing design, code, and contact details.</p>
+              <span class="badge success">Completed</span>
+            </div>
+          </article>
+          <article class="glass-card">
+            <img src="images/project-false-escape.svg" alt="Preview of False Escape concept" />
+            <div class="card-body">
+              <h3>False Escape</h3>
+              <p>A puzzle platform game concept inspired by clever mechanics and anime aesthetics.</p>
+              <span class="badge pending">Coming Soon</span>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section class="section reveal">
+        <div class="section-heading">
+          <p class="eyebrow">Quick Gallery</p>
+          <h2>Moments from my creative journey</h2>
+        </div>
+        <div class="gallery-grid">
+          <figure class="gallery-card">
+            <img loading="lazy" src="images/gallery/gallery-1.svg" alt="Stylized coding illustration" />
+            <figcaption>Creative coding flow</figcaption>
+          </figure>
+          <figure class="gallery-card">
+            <img loading="lazy" src="images/gallery/gallery-2.svg" alt="Neon game-inspired illustration" />
+            <figcaption>Game design ideas</figcaption>
+          </figure>
+          <figure class="gallery-card">
+            <img loading="lazy" src="images/gallery/gallery-3.svg" alt="Abstract UI concept" />
+            <figcaption>UI/UX explorations</figcaption>
+          </figure>
+          <figure class="gallery-card">
+            <img loading="lazy" src="images/gallery/gallery-4.svg" alt="Night-themed digital art" />
+            <figcaption>Night mode experiments</figcaption>
+          </figure>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <p>© <span id="year"></span> Afe. All Rights Reserved.</p>
+      <p>Thank you for visiting my portfolio.</p>
+      <a href="mailto:afenyamali@gmail.com">afenyamali@gmail.com</a>
+    </footer>
+
+    <button class="back-to-top" id="backToTop" aria-label="Back to top">↑</button>
+
+    <script src="js/script.js"></script>
+  </body>
+</html>
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>DARK ACE | Anime Hub</title>
     <meta name="description" content="DARK ACE is a neon anime hub with wallpapers, questions, and a player to watch anime and movies." />
     <link rel="stylesheet" href="style.css" />
@@ -106,7 +241,7 @@
             <p>Sharp edges and midnight energy.</p>
           </div>
         </article>
-        <article class="gallery-card">
+        <article class="gallery-card">gig
           <img src="https://images.unsplash.com/photo-1516280440614-37939bbacd81?auto=format&fit=crop&w=900&q=80" alt="Anime moon wallpaper" />
           <div class="card-info">
             <h3>Moon Arc</h3>

@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" role="img" aria-label="Dark Ace preview">
+  <rect width="800" height="500" rx="40" fill="#07111d"/>
+  <rect x="70" y="70" width="660" height="360" rx="28" fill="#111b2d" stroke="#33d1ff" stroke-width="4"/>
+  <rect x="110" y="120" width="240" height="140" rx="20" fill="#7c5cff"/>
+  <rect x="380" y="120" width="300" height="30" rx="10" fill="#33d1ff"/>
+  <rect x="380" y="166" width="240" height="20" rx="10" fill="#7a8ca8"/>
+  <rect x="110" y="290" width="560" height="90" rx="18" fill="#16253d"/>
+</svg>

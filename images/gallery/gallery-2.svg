@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 400" role="img" aria-label="Gallery second image">
+  <rect width="600" height="400" rx="24" fill="#14091f"/>
+  <circle cx="300" cy="200" r="90" fill="#33d1ff" opacity="0.9"/>
+  <rect x="190" y="250" width="220" height="60" rx="20" fill="#7c5cff"/>
+</svg>
