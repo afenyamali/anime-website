@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>DARK ACE | Anime Hub</title>
+    <meta name="description" content="DARK ACE is a neon anime hub with wallpapers, questions, and a player to watch anime and movies." />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="bg-orb orb-one"></div>
+    <div class="bg-orb orb-two"></div>
+
+    <header class="topbar">
+      <a href="#home" class="brand">DARK ACE</a>
+      <nav class="nav-links">
+        <a href="#home">Home</a>
+        <a href="#wallpapers">Wallpapers</a>
+        <a href="#watch">Watch</a>
+        <a href="#faq">Questions</a>
+      </nav>
+    </header>
+
+    <main id="home" class="hero">
+      <section class="hero-copy">
+        <p class="eyebrow">Neon anime universe</p>
+        <h1>Enter the dark side of anime and cinema.</h1>
+        <p class="intro">
+          DARK ACE brings together bold wallpapers, fan questions, and a streaming-style player for your favorite anime and movies.
+        </p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#watch">Start Watching</a>
+          <a class="btn btn-secondary" href="#wallpapers">Explore Wallpapers</a>
+        </div>
+        <ul class="stats">
+          <li><strong>24/7</strong><span>Live vibes</span></li>
+          <li><strong>100+</strong><span>Anime picks</span></li>
+          <li><strong>4K</strong><span>Wallpaper glow</span></li>
+        </ul>
+      </section>
+
+      <section class="hero-card">
+        <div class="card-glow"></div>
+        <h2>Tonight’s spotlight</h2>
+        <p>Watch a cinematic anime trailer and feel the neon energy of the night.</p>
+        <div class="pulse-box">
+          <span class="dot"></span>
+          <span>Now streaming</span>
+        </div>
+      </section>
+    </main>
+
+    <section id="faq" class="section">
+      <div class="section-title">
+        <p class="eyebrow">Questions</p>
+        <h2>Everything fans want to know</h2>
+      </div>
+      <div class="faq-list">
+        <article class="faq-item">
+          <button class="faq-question" aria-expanded="false">
+            What kind of content is on DARK ACE?
+            <span>+</span>
+          </button>
+          <div class="faq-answer">
+            <p>You can discover anime wallpapers, fan questions, and a player to watch anime trailers and full movie experiences.</p>
+          </div>
+        </article>
+        <article class="faq-item">
+          <button class="faq-question" aria-expanded="false">
+            Is the website mobile friendly?
+            <span>+</span>
+          </button>
+          <div class="faq-answer">
+            <p>Yes. The layout is designed to be visible and smooth on phones, tablets, and desktop screens.</p>
+          </div>
+        </article>
+        <article class="faq-item">
+          <button class="faq-question" aria-expanded="false">
+            Can I enjoy the experience with neon visuals?
+            <span>+</span>
+          </button>
+          <div class="faq-answer">
+            <p>Absolutely. DARK ACE uses a glowing dark theme with sharp contrast and immersive colors made for anime lovers.</p>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section id="wallpapers" class="section">
+      <div class="section-title">
+        <p class="eyebrow">Anime Wallpapers</p>
+        <h2>Glow through the night</h2>
+      </div>
+      <div class="gallery-grid">
+        <article class="gallery-card">
+          <img src="https://images.unsplash.com/photo-1511512578047-dfb367046420?auto=format&fit=crop&w=900&q=80" alt="Neon anime city wallpaper" />
+          <div class="card-info">
+            <h3>Neon City</h3>
+            <p>Cyber anime skyline with glowing lights.</p>
+          </div>
+        </article>
+        <article class="gallery-card">
+          <img src="https://images.unsplash.com/photo-1533158326339-7f3cf2404354?auto=format&fit=crop&w=900&q=80" alt="Anime warrior wallpaper" />
+          <div class="card-info">
+            <h3>Shadow Blade</h3>
+            <p>Sharp edges and midnight energy.</p>
+          </div>
+        </article>
+        <article class="gallery-card">
+          <img src="https://images.unsplash.com/photo-1516280440614-37939bbacd81?auto=format&fit=crop&w=900&q=80" alt="Anime moon wallpaper" />
+          <div class="card-info">
+            <h3>Moon Arc</h3>
+            <p>A dreamy atmosphere for late-night viewing.</p>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section id="watch" class="section">
+      <div class="section-title">
+        <p class="eyebrow">Watch</p>
+        <h2>Stream anime and movies in style</h2>
+      </div>
+      <div class="player-card">
+        <iframe
+          src="https://www.youtube.com/embed/2g811Eo7K8U"
+          title="Anime trailer player"
+          loading="lazy"
+          allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+          allowfullscreen
+        ></iframe>
+        <div class="player-info">
+          <h3>Dark Ace Player</h3>
+          <p>Enjoy a curated anime-inspired viewing experience with a cinematic neon vibe.</p>
+          <a class="btn btn-primary" href="#home">Back to Top</a>
+        </div>
+      </div>
+    </section>
+
+    <footer class="footer">
+      <p>© <span id="year"></span> DARK ACE. Built for anime lovers.</p>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
